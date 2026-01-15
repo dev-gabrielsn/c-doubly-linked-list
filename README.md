@@ -20,9 +20,9 @@ This project implements a **doubly linked list** to manage contacts in C. The pr
   ./contact_list
 
 ## File Structure
-main.c: User interface and program flow
-lista.c: Implementation of list functions
-lista.h: Definitions of Contato and Lista structures and function prototypes
+main.c: User interface and program flow  
+lista.c: Implementation of list functions  
+lista.h: Definitions of Contato and Lista structures and function prototypes  
 
 ## Notes
 - The program does not perform advanced validation for CPF, email, or phone number.
